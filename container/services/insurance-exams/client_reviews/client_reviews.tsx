@@ -5,28 +5,28 @@ import ClientReviews from '@/container/All-props-comp/client_reviews/client_revi
 const ClientReviewsHome = () => {
   const reviewsData = [
     {
-      image: "/t2.jpg", 
+      image: "/t2.webp", 
       name: "Olivia Bennett",
       location: "New York",
       stars: 5,
       reviewText: "I lost my job and had to support my family. During that time, I also had to attempt my insurance exam. It was very difficult for me to figure out how to pass it. But Exam Support Online supported me a lot and provided me with urgent help, which I will never forget."
     },
     {
-      image: "/t4.jpg", 
+      image: "/t4.webp", 
       name: "Daniel Foster",
       location: "Texas",
       stars: 5,
       reviewText: "This is one of the most secure, reliable, and on-time support services. I highly recommend their service!"
     },
     {
-      image: "/t1.jpg",
+      image: "/t1.webp",
       name: "Sophia Mitchell",
       location: "Florida",
       stars: 5,
       reviewText: "My friend suggested this site to me, and they saved my exam. Their tutors are highly professional and support you at any time of the day."
     },
     {
-      image: "/t3.jpg",
+      image: "/t3.webp",
       name: "Ethan Parker",
       location: "California",
       stars: 5,

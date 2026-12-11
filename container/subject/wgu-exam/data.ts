@@ -12,7 +12,7 @@ const data: SubjectPageData = {
       'On-time support, any time of the day',
       'Guidance to help you achieve your desired A or B grades',
     ],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

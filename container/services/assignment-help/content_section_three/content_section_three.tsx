@@ -33,8 +33,8 @@ const ContentSectionThree = () => {
             text: "We do not charge for revision of your assignment. If you find any gaps or need any further additions, you can ask us for revisions until you feel satisfied."
           }
         ]}
-        image1="/service/7.jpg"
-        image2="/service/6.jpg"
+        image1="/service/7.webp"
+        image2="/service/6.webp"
       />
     </>
   );

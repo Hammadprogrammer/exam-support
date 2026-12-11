@@ -11,7 +11,7 @@ const HeroSection = () => {
       {/* 1. Main Background Image */}
       <div className={styles.bgLayer}>
         <Image 
-          src="/about/bg-shape-1.png" 
+          src="/about/bg-shape-1.webp" 
           alt="background" 
           fill 
           priority 
@@ -51,7 +51,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
         >
           <div className={styles.imgContainer}>
-            <Image src="/service/6.jpg" alt="about" fill />
+            <Image src="/service/6.webp" alt="about" fill />
           </div>
         </motion.div>
 

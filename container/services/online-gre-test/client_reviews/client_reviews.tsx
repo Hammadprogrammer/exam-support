@@ -5,28 +5,28 @@ import ClientReviews from '@/container/All-props-comp/client_reviews/client_revi
 const ClientReviewsHome = () => {
   const reviewsData = [
     {
-      image: "/t2.jpg", 
+      image: "/t2.webp", 
       name: "James Wilson",
       location: "New York",
       stars: 5,
       reviewText: "I needed a competitive score. You got me 330+, and I immediately completed my GRE exam."
     },
     {
-      image: "/t4.jpg", 
+      image: "/t4.webp", 
       name: "Sarah Mitchell",
       location: "Texas",
       stars: 5,
       reviewText: "Initially, I was panicking when I heard about the time limit. But after getting help from them, they completed every task in a timely manner while helping me work towards my target score."
     },
     {
-      image: "/t1.jpg",
+      image: "/t1.webp",
       name: "Daniel Smith",
       location: "Florida",
       stars: 5,
       reviewText: "The GRE was very tough for me because, a month ago, I had an accident and needed the right support. Luckily, I found Exam Support Online, and they made the preparation process much easier for me."
     },
     {
-      image: "/t3.jpg",
+      image: "/t3.webp",
       name: "Emily Carter",
       location: "California",
       stars: 5,

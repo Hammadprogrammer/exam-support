@@ -40,7 +40,7 @@ const page = () => {
       <AboutTeamHome />
       <ContentSectionOne />
       <ExamSection />
-      <WhyStudentHireSection centerImage="/service/vector.jpg" />
+      <WhyStudentHireSection centerImage="/service/vector.webp" />
       <ContentSectionThree />
       <TrustedByHome />
       <ContentSectionFour />

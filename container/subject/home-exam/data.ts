@@ -7,7 +7,7 @@ const data: SubjectPageData = {
     subText:
       'Many online academic support services outsource their work to third-party agencies, which can result in security warnings within the learning system. We connect you with vetted professional tutors who help you learn more, faster, and easier. Don\'t lose your chance to score higher grades. Consult with our trained staff available 24/7, and get the academic support you need to make your grades skyrocket.',
     bullets: ['Smart Study Plans', 'Expert Tutors', 'Less Stress', 'Real Progress'],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',
@@ -15,21 +15,21 @@ const data: SubjectPageData = {
     description:
       'Yes, we can definitely help you solve your problem. So, if you are stressed about your upcoming exam, Exam Support Online has a solution for you. Whether you are worried about a weekly quiz, proctored final, or certification exam, our tutors can take the burden off your shoulders while providing top-quality support at affordable rates.',
     items: [
-      { title: 'Online Exam Help', description: 'Our tutors go through your course material, pick out what’s most likely to show up, and practice it with you until you feel confident.', image: '/service/1.jpg' },
-      { title: 'Proctored Exam Help', description: 'Webcams and timers can make anyone nervous. We run timed mock tests under real conditions, so test day feels familiar.', image: '/service/2.png' },
-      { title: 'Online Tests & Quizzes', description: 'Weekly quizzes seem small, until you realize they’re worth 20% of your grade. We’ve seen it happen a lot. So we keep it simple: a quick session each week, go over what’s coming, and you’re good to go.', image: '/service/11.jpg' },
-      { title: 'GRE Test Help', description: 'Our multi-talented expert can help you with your GRE too. We ensure you can build strategies that save time and boost your score.', image: '/service/4.png' },
-      { title: 'HESI Exam Help', description: 'From A2 to exit exams, we review key topics and practice question types you can solve on exam day.', image: '/service/5.png' },
-      { title: 'PSI Exam Help', description: 'Licensing exam coming up? Our tutors walk you through the content and give you practice tests that match the PSI format.', image: '/service/6.jpg' },
-      { title: 'Online Class Help', description: 'Sign up for our online class service and boost your grades. Our tutor meets with you weekly to go over lectures and readings, so this way you can keep track of your coursework.', image: '/service/7.jpg' },
-      { title: 'Online Course Help', description: 'From week one to the final, our tutors help you manage your coursework and keep moving forward.', image: '/service/8.jpg' },
-      { title: 'GED Test Help', description: 'Math, science, social studies, and reasoning through language arts, we cover all four with clear lessons and practice.', image: '/service/9.jpg' },
-      { title: 'ATI TEAS Test Help', description: 'Planning for nursing school? We help you prepare for every section of the TEAS with focused review and timed practice.', image: '/service/10.jpg' },
-      { title: 'CompTIA Exam Help', description: 'A+, Network+, Security+: our tutors explain the concepts with real-world examples and help you practice for the exam.', image: '/home/8.jpg' },
-      { title: 'Real Estate Exam Help', description: 'Property laws, contracts, and real estate math- we break it all down so you can walk into your licensing exam with confidence.', image: '/about/3.png' },
-      { title: 'PMP Exam Help', description: 'Our tutors help you study the PMBOK, understand the exam format, and practice with realistic questions.', image: '/about/4.png' },
-      { title: 'Insurance Exam Help', description: 'Insurance terms can be confusing. Our tutors explain them in plain words and help you get ready for your state licensing exam.', image: '/our-experts/3.jpg' },
-      { title: 'GMAT Test Help', description: 'Our tutors help you work on strategy, timing, and practice to help you reach your target score, one section at a time.', image: '/our-experts/hero.jpg' },
+      { title: 'Online Exam Help', description: 'Our tutors go through your course material, pick out what’s most likely to show up, and practice it with you until you feel confident.', image: '/service/1.webp' },
+      { title: 'Proctored Exam Help', description: 'Webcams and timers can make anyone nervous. We run timed mock tests under real conditions, so test day feels familiar.', image: '/service/2.webp' },
+      { title: 'Online Tests & Quizzes', description: 'Weekly quizzes seem small, until you realize they’re worth 20% of your grade. We’ve seen it happen a lot. So we keep it simple: a quick session each week, go over what’s coming, and you’re good to go.', image: '/service/11.webp' },
+      { title: 'GRE Test Help', description: 'Our multi-talented expert can help you with your GRE too. We ensure you can build strategies that save time and boost your score.', image: '/service/4.webp' },
+      { title: 'HESI Exam Help', description: 'From A2 to exit exams, we review key topics and practice question types you can solve on exam day.', image: '/service/5.webp' },
+      { title: 'PSI Exam Help', description: 'Licensing exam coming up? Our tutors walk you through the content and give you practice tests that match the PSI format.', image: '/service/6.webp' },
+      { title: 'Online Class Help', description: 'Sign up for our online class service and boost your grades. Our tutor meets with you weekly to go over lectures and readings, so this way you can keep track of your coursework.', image: '/service/7.webp' },
+      { title: 'Online Course Help', description: 'From week one to the final, our tutors help you manage your coursework and keep moving forward.', image: '/service/8.webp' },
+      { title: 'GED Test Help', description: 'Math, science, social studies, and reasoning through language arts, we cover all four with clear lessons and practice.', image: '/service/9.webp' },
+      { title: 'ATI TEAS Test Help', description: 'Planning for nursing school? We help you prepare for every section of the TEAS with focused review and timed practice.', image: '/service/10.webp' },
+      { title: 'CompTIA Exam Help', description: 'A+, Network+, Security+: our tutors explain the concepts with real-world examples and help you practice for the exam.', image: '/home/8.webp' },
+      { title: 'Real Estate Exam Help', description: 'Property laws, contracts, and real estate math- we break it all down so you can walk into your licensing exam with confidence.', image: '/about/3.webp' },
+      { title: 'PMP Exam Help', description: 'Our tutors help you study the PMBOK, understand the exam format, and practice with realistic questions.', image: '/about/4.webp' },
+      { title: 'Insurance Exam Help', description: 'Insurance terms can be confusing. Our tutors explain them in plain words and help you get ready for your state licensing exam.', image: '/our-experts/3.webp' },
+      { title: 'GMAT Test Help', description: 'Our tutors help you work on strategy, timing, and practice to help you reach your target score, one section at a time.', image: '/our-experts/hero.webp' },
     ],
   },
   counter: {
@@ -48,8 +48,8 @@ const data: SubjectPageData = {
     title2: 'I Want To Hire Someone To Take My Exam and Get Full Assistance Without Stress',
     desc2:
       'No doubt exams put lots of pressure on students, which can even ruin students\' grades. Our expert tutors are here to help you understand difficult topics, even those you have been avoiding for so long. They give you full help with time management, question strategy, and the topics you keep getting wrong. Here, we also promise to keep your privacy and personal information protected at all times. We completely understand how difficult it can be to trust someone with your online exam preparation, but here we assure you that our dedicated team will help you build confidence, improve your performance, and achieve better results.',
-    img1: '/subject/1.jpg',
-    img2: '/subject/hero.jpg',
+    img1: '/subject/1.webp',
+    img2: '/subject/hero.webp',
   },
   aboutTeam: {
     badge: 'About Our Team',
@@ -59,7 +59,7 @@ const data: SubjectPageData = {
       { title: 'Trusted and Reliable', desc: 'Students come back to us semester after semester. That is only because we have helped multiple students to get their desired results.' },
       { title: 'Driven to Help You Succeed', desc: 'We are highly focused on getting you ready, so test day feels less scary. We help you make your progress that makes an impact.' },
     ],
-    imageSrc: '/subject/4.png',
+    imageSrc: '/subject/4.webp',
   },
   contentOne: {
     heading1: 'Achieve Academic Excellence With Pay Someone to Do My Online Exam',
@@ -68,8 +68,8 @@ const data: SubjectPageData = {
     heading2: 'Hire a Qualified Expert To Do My Exam For Me',
     description2:
       'When you plan to pay someone to do your exam, first consider your professors\' requirements and make sure you receive original academic guidance. We have carefully selected a team of highly qualified tutors with academic expertise in various fields. And you know, only the top 5% of experts who meet our professional requirements are chosen to be part of our team. We have designed our system to make exam preparation easier by understanding academic needs and offering personalized care.',
-    image1: '/about/2.jpg',
-    image2: '/subject/5.png',
+    image1: '/about/2.webp',
+    image2: '/subject/5.webp',
   },
   whyHire: {
     heading: 'Why Students Use Our Professional Take My Online Exam Service',

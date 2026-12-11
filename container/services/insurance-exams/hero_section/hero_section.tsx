@@ -17,7 +17,7 @@ const HeroSection = () => {
               "24/7 Support Assured",
               "Affordable Pricing"
             ],
-            bgImage: "/home/9.jpg"
+            bgImage: "/home/9.webp"
           },
           {
             topText: "Hire Insurance Exam Experts",
@@ -29,7 +29,7 @@ const HeroSection = () => {
               "24/7 Support Assured",
               "Affordable Pricing"
             ],
-            bgImage: "/home/hero.jpg"
+            bgImage: "/home/hero.webp"
           },
           {
             topText: "Insurance Licensing Exam",
@@ -41,7 +41,7 @@ const HeroSection = () => {
               "24/7 Support Assured",
               "Affordable Pricing"
             ],
-            bgImage: "/home/1.png"
+            bgImage: "/home/1.webp"
           }
         ]}
       />

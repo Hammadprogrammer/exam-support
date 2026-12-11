@@ -12,7 +12,7 @@ const data: SubjectPageData = {
       'Round-the-clock support',
       'Student-Friendly Prices',
     ],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

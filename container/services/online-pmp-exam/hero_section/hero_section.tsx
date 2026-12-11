@@ -16,7 +16,7 @@ const HeroSection = () => {
               "1,000s of Happy Clients",
               "10 Years of Delivering Student Support"
             ],
-            bgImage: "/home/1.png"
+            bgImage: "/home/1.webp"
           },
           {
             topText: "Do My PMP Exam",
@@ -27,7 +27,7 @@ const HeroSection = () => {
               "1,000s of Happy Clients",
               "10 Years of Delivering Student Support"
             ],
-            bgImage: "/home/9.jpg"
+            bgImage: "/home/9.webp"
           },
           {
             topText: "Take My PMP Exam",
@@ -38,7 +38,7 @@ const HeroSection = () => {
               "1,000s of Happy Clients",
               "10 Years of Delivering Student Support"
             ],
-            bgImage: "/home/hero.jpg"
+            bgImage: "/home/hero.webp"
           }
         ]}
       />

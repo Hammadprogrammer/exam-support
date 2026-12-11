@@ -5,35 +5,35 @@ import ClientReviews from '@/container/All-props-comp/client_reviews/client_revi
 const ClientReviewsHome = () => {
   const reviewsData = [
     {
-      image: "/t2.jpg", 
+      image: "/t2.webp", 
       name: "James Wilson",
       location: "USA",
       stars: 5,
       reviewText: "I ranked them 10/10. They delivered the coursework within the time they stated and completed the work fully. Would 100% recommend."
     },
     {
-      image: "/t4.jpg", 
+      image: "/t4.webp", 
       name: "Sarah Mitchell",
       location: "USA",
       stars: 5,
       reviewText: "My schedule was packed with work and family stuff, but they helped a lot with my TEAS exam preparation, and I achieved good scores."
     },
     {
-      image: "/t1.jpg",
+      image: "/t1.webp",
       name: "Daniel Smith",
       location: "USA",
       stars: 5,
       reviewText: "I wanted to prepare for my exam safely and securely. Their team supported me smoothly, and I scored 76%."
     },
     {
-      image: "/t3.jpg",
+      image: "/t3.webp",
       name: "Olivia Brown",
       location: "USA",
       stars: 5,
       reviewText: "I tried multiple sources but didn't pass the exam. Exam Support Online helped me a lot in working towards my dream scores."
     },
     {
-      image: "/t2.jpg",
+      image: "/t2.webp",
       name: "Emily Carter",
       location: "USA",
       stars: 5,

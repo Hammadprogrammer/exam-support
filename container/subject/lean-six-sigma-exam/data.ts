@@ -12,7 +12,7 @@ const data: SubjectPageData = {
       'On-time Assistance',
       'A or B Grades Guaranteed',
     ],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

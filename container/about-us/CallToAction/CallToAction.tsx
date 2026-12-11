@@ -28,7 +28,7 @@ const CallToAction = () => {
           >
             <div className={styles.imageBox}>
               <Image 
-                src="/about/3.png" 
+                src="/about/3.webp" 
                 alt="CTA Image" 
                 width={600} 
                 height={500}

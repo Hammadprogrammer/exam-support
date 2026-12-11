@@ -8,7 +8,7 @@ const data: SubjectPageData = {
       'Finding it hard to complete AWS certification on your own? Get professional guidance throughout preparation.',
     bullets: ['Expert AWS Guidance', 'Online Exam Preparation', 'Technical Specialists', 'Flexible Learning Support'],
     cta: 'Get Started Today',
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

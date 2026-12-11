@@ -17,7 +17,7 @@ const HeroSection = () => {
               "No Hidden Charges",
               "High Score Assurance"
             ],
-            bgImage: "/home/9.jpg"
+            bgImage: "/home/9.webp"
           },
           {
             topText: "Expert GRE Support",
@@ -29,7 +29,7 @@ const HeroSection = () => {
               "No Hidden Charges",
               "High Score Assurance"
             ],
-            bgImage: "/home/hero.jpg"
+            bgImage: "/home/hero.webp"
           },
           {
             topText: "GRE At-Home Test",
@@ -41,7 +41,7 @@ const HeroSection = () => {
               "No Hidden Charges",
               "High Score Assurance"
             ],
-            bgImage: "/home/1.png"
+            bgImage: "/home/1.webp"
           }
         ]}
       />

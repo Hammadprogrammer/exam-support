@@ -12,7 +12,7 @@ const AboutTeamHome = () => {
       heading="Secure Your PMP Exam With Our Trusted Experts"
       statValue={85}
       statLabel="Satisfied Students and parents"
-      imageSrc="/service/1.jpg"
+      imageSrc="/service/1.webp"
       features={[
         {
           icon: <AutoStoriesIcon />,

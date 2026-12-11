@@ -17,7 +17,7 @@ const HeroSection = () => {
               "Successful Results",
               "Secure Transactions"
             ],
-            bgImage: "/home/hero.jpg"
+            bgImage: "/home/hero.webp"
           },
           {
             topText: "Write My Assignment",
@@ -29,7 +29,7 @@ const HeroSection = () => {
               "Successful Results",
               "Secure Transactions"
             ],
-            bgImage: "/home/1.png"
+            bgImage: "/home/1.webp"
           },
           {
             topText: "Do My Assignment",
@@ -41,7 +41,7 @@ const HeroSection = () => {
               "Successful Results",
               "Secure Transactions"
             ],
-            bgImage: "/home/9.jpg"
+            bgImage: "/home/9.webp"
           }
         ]}
       />

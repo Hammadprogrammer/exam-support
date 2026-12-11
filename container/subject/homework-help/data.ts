@@ -12,7 +12,7 @@ const data: SubjectPageData = {
       'We keep your information 100% private.',
       '10,000+ students are satisfied with our service.',
     ],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

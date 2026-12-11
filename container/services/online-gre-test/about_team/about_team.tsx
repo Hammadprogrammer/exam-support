@@ -12,7 +12,7 @@ const AboutTeamHome = () => {
       heading="Achieve a Top Score With Our Safe and Reliable Service"
       statValue={85}
       statLabel="Satisfied Students and parents"
-      imageSrc="/service/1.jpg"
+      imageSrc="/service/1.webp"
       features={[
         {
           icon: <AutoStoriesIcon />,

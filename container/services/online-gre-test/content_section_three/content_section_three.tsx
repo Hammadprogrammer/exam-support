@@ -33,8 +33,8 @@ const ContentSectionThree = () => {
             text: "We are experienced in delivering results, and we have secured a 98th percentile rank for our 186 students, which means the majority of them get high scores."
           }
         ]}
-        image1="/service/7.jpg"
-        image2="/service/6.jpg"
+        image1="/service/7.webp"
+        image2="/service/6.webp"
       />
     </>
   );

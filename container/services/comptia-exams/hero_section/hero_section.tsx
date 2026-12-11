@@ -17,7 +17,7 @@ const HeroSection = () => {
               "Timely Support",
               "First Attempt Success"
             ],
-            bgImage: "/home/1.png"
+            bgImage: "/home/1.webp"
           },
           {
             topText: "Confident and Accurate",
@@ -29,7 +29,7 @@ const HeroSection = () => {
               "Timely Support",
               "First Attempt Success"
             ],
-            bgImage: "/home/9.jpg"
+            bgImage: "/home/9.webp"
           },
           {
             topText: "Peace of Mind",
@@ -41,7 +41,7 @@ const HeroSection = () => {
               "Timely Support",
               "First Attempt Success"
             ],
-            bgImage: "/home/hero.jpg"
+            bgImage: "/home/hero.webp"
           }
         ]}
       />

@@ -31,7 +31,7 @@ const AboutTeamHome = () => {
       features={featuresData}
       statValue={95}
       statLabel="Success Rate"
-      imageSrc="/service/1.jpg"
+      imageSrc="/service/1.webp"
     />
   );
 };

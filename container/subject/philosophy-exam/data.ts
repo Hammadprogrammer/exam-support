@@ -7,7 +7,7 @@ const data: SubjectPageData = {
     subText:
       'Listen, students, getting higher grades in philosophy exams is often a dream for many. This is where Exam Support Online service is available for you. We are renowned in the exam industry and can meet the various requirements of students at an affordable price point. So, this is the right time to avail yourself of flexible exam support across the USA. This specialized and professional service offers you:',
     bullets: ['Step-by-step concept explanations', 'Topic-wise study plans', '24-hour online exam support', 'Quick and fast responses'],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

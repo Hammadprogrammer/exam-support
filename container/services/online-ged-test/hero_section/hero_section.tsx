@@ -16,7 +16,7 @@ const HeroSection = () => {
               "Fast and urgent help",
               "Confidential service"
             ],
-            bgImage: "/home/hero.jpg"
+            bgImage: "/home/hero.webp"
           }
         ]}
       />

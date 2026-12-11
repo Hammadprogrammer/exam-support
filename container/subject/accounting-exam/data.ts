@@ -8,7 +8,7 @@ const data: SubjectPageData = {
       'Connecting accounting concepts to exam questions for high-scoring results! ExamSupportOnline is here to strengthen your understanding and academic performance. Just tell us to take my online accounting exam for me, and let our experts handle everything for you.',
     bullets: ['Subject Expertise', 'Timely Support', 'Student-Friendly Budget', 'High-end Encryption'],
     cta: 'Get Exam Support',
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

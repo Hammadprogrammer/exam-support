@@ -7,7 +7,7 @@ const data: SubjectPageData = {
     subText:
       'Ready to boost your career in real estate? Our experienced team at Exam Support Online helps you pass your exam on your first try. So, connect with us:',
     bullets: ['Expert Real Estate Exam Help', '24/7 Help Support', 'Quick Response', 'Guaranteed Result'],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

@@ -12,7 +12,7 @@ const data: SubjectPageData = {
       'Top Score Guaranteed',
       'On-Time Exam Preparation Support',
     ],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

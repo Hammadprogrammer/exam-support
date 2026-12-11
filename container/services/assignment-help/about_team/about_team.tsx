@@ -12,7 +12,7 @@ const AboutTeamHome = () => {
       heading="Best Assignment Writing Services Ready to Serve"
       statValue={85}
       statLabel="Satisfied Students and parents"
-      imageSrc="/service/1.jpg"
+      imageSrc="/service/1.webp"
       features={[
         {
           icon: <AutoStoriesIcon />,
@@ -22,7 +22,7 @@ const AboutTeamHome = () => {
         {
           icon: <VerifiedUserIcon />,
           title: "Discount With Every Order",
-          desc: "If you are looking for online assignment help, then Exam Support Online offers you a whopping discount of 25% with every order."
+          desc: "If you are looking for online assignment help, then Exam Support Online offers you a whopping discount of 50% with every order."
         },
         {
           icon: <TrendingUpIcon />,

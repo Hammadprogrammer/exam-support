@@ -7,7 +7,7 @@ const data: SubjectPageData = {
     subText:
       'Are you looking for expert help with your Azure exam? If yes, then come to us. We offer real-time exam support to help you succeed. Our experienced tutors provide guidance for AZ-104, AZ-305, AZ-500, and the full Azure certification catalog.',
     bullets: ['Experienced Azure Tutors', '700+ Score Preparation Target', '24/7 Live Azure Expert Support', 'Reliable and Confidential Support'],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

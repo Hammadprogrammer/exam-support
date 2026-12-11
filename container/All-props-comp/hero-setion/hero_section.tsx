@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
+import { preload } from 'react-dom';
 import Link from 'next/link';
 import { motion, AnimatePresence, Variants } from 'framer-motion';
 
@@ -24,9 +25,9 @@ interface HeroProps {
 }
 
 const defaultBgImages = [
-  "/home/hero.jpg",
-  "/home/1.png",
-  "/home/9.jpg"
+  "/home/hero.webp",
+  "/home/1.webp",
+  "/home/9.webp"
 ];
 
 const slideVariants: Variants = {
@@ -136,28 +137,36 @@ const Hero: React.FC<HeroProps> = ({
   const slideIndex = ((page % actualSlides.length) + actualSlides.length) % actualSlides.length;
   const current = actualSlides[slideIndex];
 
+  // Render plain elements until the first slide change so the initial load skips framer-motion work.
+  const [animated, setAnimated] = useState(false);
+  const Slide: React.ElementType = animated ? motion.div : 'div';
+  const Child: React.ElementType = animated ? motion.div : 'div';
+  const Heading: React.ElementType = animated ? motion.h1 : 'h1';
+  const slideProps = animated ? { custom: direction, variants: slideVariants, initial: 'enter', animate: 'center', exit: 'exit' } : {};
+  const childProps = animated ? { variants: childVariants } : {};
+
   const paginate = (newDirection: number) => {
+    setAnimated(true);
     setTuple([page + newDirection, newDirection]);
   };
 
 
   if (actualSlides.length === 0) return null;
+  preload(actualSlides[0].bgImage, { as: 'image', fetchPriority: 'high' });
 
   return (
     <div className="relative w-full min-h-[100svh] flex items-center justify-center overflow-hidden bg-[#061f3a] group py-8 md:py-0">
       {/* Background Images Slider */}
       <AnimatePresence initial={false} custom={direction}>
-        <motion.div
+        <Slide
           key={page}
-          custom={direction}
-          variants={slideVariants}
-          initial="enter"
-          animate="center"
-          exit="exit"
-          transition={{
-            x: { type: "spring", stiffness: 300, damping: 30 },
-            opacity: { duration: 0.3 }
-          }}
+          {...slideProps}
+          {...(animated && {
+            transition: {
+              x: { type: "spring", stiffness: 300, damping: 30 },
+              opacity: { duration: 0.3 }
+            }
+          })}
           className="absolute inset-0 w-full h-full bg-cover bg-center lg:bg-[length:100%_auto] lg:bg-top bg-no-repeat"
           style={{ backgroundImage: `url('${current.bgImage}')` }}
         />
@@ -169,37 +178,33 @@ const Hero: React.FC<HeroProps> = ({
       {/* Content Wrapper */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid items-center">
         <AnimatePresence initial={false} custom={direction}>
-          <motion.div
+          <Slide
             key={page}
-            custom={direction}
-            variants={slideVariants}
-            initial="enter"
-            animate="center"
-            exit="exit"
+            {...slideProps}
             className="col-start-1 row-start-1 w-full flex flex-col lg:flex-row items-start lg:items-center justify-between gap-12"
           >
             {/* Left Side - Text Content Slider */}
             <div className="flex-1 w-full lg:pr-10 flex flex-col justify-center text-left py-6 md:py-10">
               {current.topText && (
-                 <motion.div variants={childVariants} className="mb-4">
+                 <Child {...childProps} className="mb-4">
                     <span className="text-[#FFC107] font-bold text-base sm:text-lg md:text-xl relative inline-block pb-2 tracking-wider">
                       {current.topText}
                       <svg className="absolute -bottom-1 left-0 w-full h-2 z-[-1]" viewBox="0 0 100 20" preserveAspectRatio="none">
                         <path d="M0,10 Q12.5,20 25,10 T50,10 T75,10 T100,10" fill="none" stroke="#FFC107" strokeWidth="4" />
                       </svg>
                     </span>
-                 </motion.div>
+                 </Child>
               )}
               
-              <motion.h1 variants={childVariants} className="text-[28px] leading-[1.2] sm:text-4xl md:text-5xl lg:text-1xl font-extrabold mb-4 text-white">
+              <Heading {...childProps} className="text-[28px] leading-[1.2] sm:text-4xl md:text-5xl lg:text-1xl font-extrabold mb-4 text-white">
                 {current.heading}
-              </motion.h1>
+              </Heading>
               
-              <motion.div variants={childVariants} className="text-sm sm:text-base md:text-lg text-[#c9d4ea] mb-6 max-w-2xl lg:mx-0 leading-relaxed font-medium">
+              <Child {...childProps} className="text-sm sm:text-base md:text-lg text-[#c9d4ea] mb-6 max-w-2xl lg:mx-0 leading-relaxed font-medium">
                 {current.subText}
-              </motion.div>
+              </Child>
 
-                <motion.div variants={childVariants} className="mb-8 flex flex-col items-start">
+                <Child {...childProps} className="mb-8 flex flex-col items-start">
                   <ul className="space-y-3 text-left">
                     {current.bullets && current.bullets.map((point, index) => (
                       <li key={index} className="text-sm sm:text-base md:text-lg font-medium text-white tracking-wide flex items-start">
@@ -208,20 +213,20 @@ const Hero: React.FC<HeroProps> = ({
                       </li>
                     ))}
                   </ul>
-                </motion.div>
+                </Child>
 
-              <motion.div variants={childVariants}>
+              <Child {...childProps}>
                 <Link 
                   href="/contact/" 
                   className="inline-flex items-center justify-center px-8 py-4 text-lg font-bold text-white bg-[#FFC107] rounded-lg hover:bg-[#e09500] transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 active:scale-95"
                 >
                   {current.ctaText ?? 'Get Started'} ➜
                 </Link>
-              </motion.div>
+              </Child>
             </div>
 
             {/* Right Side - Lead Form */}
-            <motion.div variants={childVariants} className="w-full max-w-md lg:mx-0 relative z-20">
+            <Child {...childProps} className="w-full max-w-md lg:mx-0 relative z-20">
               {/* Deal of the Day Badge */}
               <div className="absolute -top-5 left-6 bg-[#FFC107] text-white font-bold py-2 px-6 rounded-t-xl rounded-br-xl shadow-lg z-20">
                 Deal of the Day
@@ -230,7 +235,7 @@ const Hero: React.FC<HeroProps> = ({
               <div className="bg-white rounded-2xl shadow-2xl p-6 sm:p-8 pt-10 sm:pt-12 relative z-10">
                 <div className="text-center mb-6">
                   <h3 className="text-[#16305c] text-lg md:text-xl font-bold relative inline-block uppercase tracking-wide pb-2 z-10">
-                    GET 60% FLAT DISCOUNT!
+                    GET 50% FLAT DISCOUNT!
                     <svg className="absolute -bottom-2 left-0 w-full h-3 z-[-1]" viewBox="0 0 100 20" preserveAspectRatio="none">
                       <path d="M0,10 Q12.5,20 25,10 T50,10 T75,10 T100,10" fill="none" stroke="#FFC107" strokeWidth="3" />
                     </svg>
@@ -297,8 +302,8 @@ const Hero: React.FC<HeroProps> = ({
                     </AnimatePresence>
                   </form>
               </div>
-            </motion.div>
-          </motion.div>
+            </Child>
+          </Slide>
         </AnimatePresence>
       </div>
       

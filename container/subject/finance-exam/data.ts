@@ -7,7 +7,7 @@ const data: SubjectPageData = {
     subText:
       'Business students face a heavy load of finance exams. Even the best students are stretched thin by quantitative analysis, risk modeling, and complex valuation. Here, we have onboarded master\'s or PhD tutors who help you prepare for the finance exam and achieve better grades. Plus, we are a 100% confidential, trusted, and affordable exam support service.',
     bullets: ['100% Privacy', 'Plagiarism-Free Work', 'Expert Assistance'],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',
@@ -86,7 +86,7 @@ const data: SubjectPageData = {
     contactHeading: 'Place Your Request Here',
     contactDescription: 'You may communicate with us through chat. Our professionals are available to respond to you at any time of the day.',
     formHeading: 'Early Bird Discount',
-    formDescription: 'Get 20% off on your first session',
+    formDescription: 'Get 50% off on your first session',
   },
   reviews: {
     badgeTitle: 'Client Review',

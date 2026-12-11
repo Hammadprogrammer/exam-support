@@ -20,8 +20,8 @@ const ContentThree: React.FC<ContentProps> = ({
   description1, 
   heading2, 
   description2, 
-  image1 = "/subject/5.png", 
-  image2 = "/subject/1.jpg",
+  image1 = "/subject/5.webp", 
+  image2 = "/subject/1.webp",
   topHeading,
   topDescription,
   features
@@ -88,10 +88,10 @@ const ContentThree: React.FC<ContentProps> = ({
             transition={{ duration: 0.8, delay: 0.4 }}
           >
             <div className={styles.imageWrapper}>
-              <img src={image1} alt="Exam Success" />
+              <img src={image1} alt="Exam Success" loading="lazy" decoding="async" />
             </div>
             <div className={styles.imageWrapper}>
-              <img src={image2} alt="Online Tutors" />
+              <img src={image2} alt="Online Tutors" loading="lazy" decoding="async" />
             </div>
           </motion.div>
 

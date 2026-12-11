@@ -43,7 +43,7 @@ const ContentFour: React.FC<ContentFourProps> = ({
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
           >
-            <img src={image1} alt="Guaranteed Exam Success" />
+            <img src={image1} alt="Guaranteed Exam Success" loading="lazy" decoding="async" />
           </motion.div>
         </div>
 
@@ -66,7 +66,7 @@ const ContentFour: React.FC<ContentFourProps> = ({
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <img src={image2} alt="Expert Tutors Guidance" />
+            <img src={image2} alt="Expert Tutors Guidance" loading="lazy" decoding="async" />
           </motion.div>
         </div>
 

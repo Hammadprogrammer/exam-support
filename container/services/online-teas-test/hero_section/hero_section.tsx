@@ -17,7 +17,7 @@ const HeroSection = () => {
               "Guaranteed Success",
               "Confidentiality"
             ],
-            bgImage: "/home/hero.jpg"
+            bgImage: "/home/hero.webp"
           },
           {
             topText: "Expert TEAS Tutors",
@@ -29,7 +29,7 @@ const HeroSection = () => {
               "Guaranteed Success",
               "Confidentiality"
             ],
-            bgImage: "/home/1.png"
+            bgImage: "/home/1.webp"
           },
           {
             topText: "We Are Here to Help You",
@@ -41,7 +41,7 @@ const HeroSection = () => {
               "Guaranteed Success",
               "Confidentiality"
             ],
-            bgImage: "/home/9.jpg"
+            bgImage: "/home/9.webp"
           }
         ]}
       />

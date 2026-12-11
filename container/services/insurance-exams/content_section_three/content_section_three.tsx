@@ -33,8 +33,8 @@ const ContentSectionThree = () => {
             text: "Our goal is to reduce the risk of failure. We help you prepare for success on your first attempt by focusing on accuracy, practice, and proper guidance."
           }
         ]}
-        image1="/service/7.jpg"
-        image2="/service/6.jpg"
+        image1="/service/7.webp"
+        image2="/service/6.webp"
       />
     </>
   );

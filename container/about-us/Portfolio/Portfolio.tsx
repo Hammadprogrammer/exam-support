@@ -11,7 +11,7 @@ const Portfolio = () => {
       title: "Online PMP Exam",
       bgColor: "#eef2fa", 
       btnColor: "#16305c", // Blue
-      image: "/service/9.jpg",
+      image: "/service/9.webp",
       btnText: "Join With Us →",
       url: "/take-my-pmp-exam"
     },
@@ -19,7 +19,7 @@ const Portfolio = () => {
       title: "GED Exams",
       bgColor: "#eef2fa", // Light blue
       btnColor: "#16305c", // Blue
-      image: "/service/10.jpg",
+      image: "/service/10.webp",
       btnText: "Join With Us →",
       url: "/take-my-ged-exam"
     },

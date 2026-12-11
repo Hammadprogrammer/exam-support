@@ -7,7 +7,7 @@ const data: SubjectPageData = {
     subText:
       'Nursing is not as easy as it looks. Many students find it difficult to balance never-ending exams, lectures, and clinical rotations. Exam Support Online provides time-saving assistance and professional guidance to all students across the USA. Our team of nursing specialists helps students prepare for challenging tests and assessments with a focus on accuracy and confidentiality. We understand how stressful nursing exams can be. Thanks to our team, we provide you with an all-in-one exam solution to help you feel more confident and prepared.',
     bullets: ['Simple Process', 'Safe and Secure', 'Guaranteed Result', 'Money-Back Guarantee'],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

@@ -1,18 +1,37 @@
 "use client";
-import React from 'react';
+import React, { lazy } from 'react';
 import Hero from '@/container/All-props-comp/hero-setion/hero_section';
-import OurService from '@/container/All-props-comp/our_service/our_service';
-import CounterSection from '@/container/All-props-comp/counter_section/counter_section';
-import ContentSectionTwo from '@/container/All-props-comp/content_section_two/content_section_two';
-import AboutTeam from '@/container/All-props-comp/about_team/about_team';
-import ContentOne from '@/container/All-props-comp/Content_section_one/Content_section_one';
-import WhyStudentHire from '@/container/All-props-comp/why_student_hire/why_student_hire';
-import GetQuote from '@/container/All-props-comp/get_quote/get_quote';
-import ClientReviews from '@/container/All-props-comp/client_reviews/client_reviews';
-import ContentThree from '@/container/All-props-comp/content_section_three/content_section_three';
-import FAQSection from '@/container/All-props-comp/fqa-read/fqa';
-import ExamSection from '@/container/home/exam_section/exam_section';
-import TrustedByHome from '@/container/home/trusted_by/trusted_by';
+import LazyHydrate from '@/share-component/lazy-hydrate/lazy-hydrate';
+
+// Styles of the lazy sections are imported eagerly so the server-rendered HTML is styled before their JS loads.
+import 'swiper/css';
+import 'swiper/css/pagination';
+import '@/container/All-props-comp/our_service/our_service.module.scss';
+import '@/container/All-props-comp/counter_section/counter_section.module.scss';
+import '@/container/All-props-comp/content_section_two/content_section_two.module.scss';
+import '@/container/All-props-comp/about_team/about_team.module.scss';
+import '@/container/All-props-comp/Content_section_one/Content_section_one.module.scss';
+import '@/container/All-props-comp/why_student_hire/why_student_hire.module.scss';
+import '@/container/All-props-comp/get_quote/get_quote.module.scss';
+import '@/container/All-props-comp/client_reviews/client_reviews.module.scss';
+import '@/container/All-props-comp/content_section_three/content_section_three.module.scss';
+import '@/container/All-props-comp/fqa-read/fqa.module.scss';
+import '@/container/All-props-comp/exam_section/exam_section.module.scss';
+import '@/container/All-props-comp/trusted_by/trusted_by.module.scss';
+
+// React.lazy (not next/dynamic) so below-the-fold code isn't preloaded during the initial page load.
+const OurService = lazy(() => import('@/container/All-props-comp/our_service/our_service'));
+const CounterSection = lazy(() => import('@/container/All-props-comp/counter_section/counter_section'));
+const ContentSectionTwo = lazy(() => import('@/container/All-props-comp/content_section_two/content_section_two'));
+const AboutTeam = lazy(() => import('@/container/All-props-comp/about_team/about_team'));
+const ContentOne = lazy(() => import('@/container/All-props-comp/Content_section_one/Content_section_one'));
+const WhyStudentHire = lazy(() => import('@/container/All-props-comp/why_student_hire/why_student_hire'));
+const GetQuote = lazy(() => import('@/container/All-props-comp/get_quote/get_quote'));
+const ClientReviews = lazy(() => import('@/container/All-props-comp/client_reviews/client_reviews'));
+const ContentThree = lazy(() => import('@/container/All-props-comp/content_section_three/content_section_three'));
+const FAQSection = lazy(() => import('@/container/All-props-comp/fqa-read/fqa'));
+const ExamSection = lazy(() => import('@/container/home/exam_section/exam_section'));
+const TrustedByHome = lazy(() => import('@/container/home/trusted_by/trusted_by'));
 
 import AutoStoriesIcon from '@mui/icons-material/AutoStories';
 import VerifiedUserIcon from '@mui/icons-material/VerifiedUser';
@@ -37,14 +56,14 @@ const WHY_ICONS = [
 ];
 
 const SERVICE_IMAGES = [
-  '/service/1.jpg', '/service/2.png', '/service/4.png', '/service/5.png', '/service/6.jpg',
-  '/service/7.jpg', '/service/8.jpg', '/service/9.jpg', '/service/10.jpg', '/service/11.jpg',
-  '/home/2.png', '/home/3.jpg', '/home/4.png', '/home/5.jpg', '/home/6.jpg',
+  '/service/1.webp', '/service/2.webp', '/service/4.webp', '/service/5.webp', '/service/6.webp',
+  '/service/7.webp', '/service/8.webp', '/service/9.webp', '/service/10.webp', '/service/11.webp',
+  '/home/2.webp', '/home/3.webp', '/home/4.webp', '/home/5.webp', '/home/6.webp',
 ];
 
-const EXTRA_IMAGES = ['/service/7.jpg', '/service/6.jpg', '/service/8.jpg', '/service/9.jpg', '/service/10.jpg', '/about/2.jpg'];
+const EXTRA_IMAGES = ['/service/7.webp', '/service/6.webp', '/service/8.webp', '/service/9.webp', '/service/10.webp', '/about/2.webp'];
 
-const REVIEW_IMAGES = ['/t1.jpg', '/t2.jpg', '/t3.jpg', '/t4.jpg', '/reviewer-ryan.png'];
+const REVIEW_IMAGES = ['/t1.webp', '/t2.webp', '/t3.webp', '/t4.webp', '/reviewer-ryan.webp'];
 
 const SERVICE_LINKS: [RegExp, string][] = [
   [/gre/i, '/take-my-gre-exam'],
@@ -137,90 +156,113 @@ const SubjectPage = ({ data }: { data: SubjectPageData }) => {
             subText: <p>{hero.subText}</p>,
             bullets: hero.bullets,
             ctaText: hero.cta,
-            bgImage: hero.bgImage || '/home/hero.jpg',
+            bgImage: hero.bgImage || '/home/hero.webp',
           },
         ]}
       />
-      <OurService
-        services={serviceItems}
-        h6={services.badge}
-        h4={services.heading}
-        description={services.description}
-      />
-      <CounterSection badge={counter.badge} heading={counter.heading} stats={counter.stats} />
-      <ContentSectionTwo
-        title1={contentTwo.title1}
-        desc1={contentTwo.desc1}
-        title2={contentTwo.title2}
-        desc2={contentTwo.desc2}
-        img1={contentTwo.img1 || "/subject/4.png"}
-        img2={contentTwo.img2 || "/subject/5.png"}
-      />
-      <AboutTeam
-        badge={aboutTeam.badge}
-        heading={aboutTeam.heading}
-        features={aboutFeatures}
-        statValue={aboutTeam.statValue ?? 85}
-        statLabel={aboutTeam.statLabel ?? 'Satisfied Students and parents'}
-        imageSrc={aboutTeam.imageSrc || "/subject/1.jpg"}
-      />
-      <ContentOne
-        heading1={contentOne.heading1}
-        description1={contentOne.description1}
-        heading2={contentOne.heading2}
-        description2={contentOne.description2}
-        image1={contentOne.image1 || "/subject/2.png"}
-        image2={contentOne.image2 || "/subject/hero.jpg"}
-      />
-      <ExamSection />
-      <WhyStudentHire
-        centerImage="/our-experts/vector.jpg"
-        heading={whyHire.heading}
-        subHeading={whyHire.subHeading}
-        featuresLeft={whyFeatures.slice(0, half)}
-        featuresRight={whyFeatures.slice(half)}
-      />
-      <TrustedByHome />
+      <LazyHydrate className="cv-auto">
+        <OurService
+          services={serviceItems}
+          h6={services.badge}
+          h4={services.heading}
+          description={services.description}
+        />
+      </LazyHydrate>
+      <LazyHydrate className="cv-auto">
+        <CounterSection badge={counter.badge} heading={counter.heading} stats={counter.stats} />
+      </LazyHydrate>
+      <LazyHydrate className="cv-auto">
+        <ContentSectionTwo
+          title1={contentTwo.title1}
+          desc1={contentTwo.desc1}
+          title2={contentTwo.title2}
+          desc2={contentTwo.desc2}
+          img1={contentTwo.img1 || "/subject/4.webp"}
+          img2={contentTwo.img2 || "/subject/5.webp"}
+        />
+      </LazyHydrate>
+      <LazyHydrate className="cv-auto">
+        <AboutTeam
+          badge={aboutTeam.badge}
+          heading={aboutTeam.heading}
+          features={aboutFeatures}
+          statValue={aboutTeam.statValue ?? 85}
+          statLabel={aboutTeam.statLabel ?? 'Satisfied Students and parents'}
+          imageSrc={aboutTeam.imageSrc || "/subject/1.webp"}
+        />
+      </LazyHydrate>
+      <LazyHydrate className="cv-auto">
+        <ContentOne
+          heading1={contentOne.heading1}
+          description1={contentOne.description1}
+          heading2={contentOne.heading2}
+          description2={contentOne.description2}
+          image1={contentOne.image1 || "/subject/2.webp"}
+          image2={contentOne.image2 || "/subject/hero.webp"}
+        />
+      </LazyHydrate>
+      <LazyHydrate className="cv-auto">
+        <ExamSection />
+      </LazyHydrate>
+      <LazyHydrate className="cv-auto">
+        <WhyStudentHire
+          centerImage="/our-experts/vector.webp"
+          heading={whyHire.heading}
+          subHeading={whyHire.subHeading}
+          featuresLeft={whyFeatures.slice(0, half)}
+          featuresRight={whyFeatures.slice(half)}
+        />
+      </LazyHydrate>
+      <LazyHydrate className="cv-auto">
+        <TrustedByHome />
+      </LazyHydrate>
       {extraBlocks.map(([first, second], i) => (
-        <ContentThree
-          key={first.heading}
-          heading1={first.heading}
-          description1={first.description}
-          features={first.features?.map((f) => ({ title: f.title, text: f.desc }))}
-          heading2={second?.heading}
-          description2={second?.description}
-          image1={EXTRA_IMAGES[(i * 2) % EXTRA_IMAGES.length]}
-          image2={EXTRA_IMAGES[(i * 2 + 1) % EXTRA_IMAGES.length]}
-        />
+        <LazyHydrate key={first.heading} className="cv-auto">
+          <ContentThree
+            heading1={first.heading}
+            description1={first.description}
+            features={first.features?.map((f) => ({ title: f.title, text: f.desc }))}
+            heading2={second?.heading}
+            description2={second?.description}
+            image1={EXTRA_IMAGES[(i * 2) % EXTRA_IMAGES.length]}
+            image2={EXTRA_IMAGES[(i * 2 + 1) % EXTRA_IMAGES.length]}
+          />
+        </LazyHydrate>
       ))}
-      <GetQuote
-        topLabel={getQuote.topLabel}
-        heading={getQuote.heading}
-        description={getQuote.description}
-        contactHeading={getQuote.contactHeading}
-        contactDescription={getQuote.contactDescription}
-        phone="+1 408-664-0987"
-        email="info@examsupportonline.com"
-        liveChatText='Live Chat: Type Yes to Start'
-        formHeading={getQuote.formHeading}
-        formDescription={getQuote.formDescription}
-        btnText="Get Instant Quote"
-      />
-      <ClientReviews
-        badgeTitle={reviews.badgeTitle}
-        mainTitle={reviews.mainTitle}
-        description={reviews.description}
-        buttonText="Contact Us"
-        buttonLink="/contact/"
-        reviews={reviewItems}
-      />
-      {faq && (
-        <FAQSection
-          mainTitle={faq.mainTitle}
-          description={faq.description}
-          buttonText="Talk to our experts"
-          faqList={faq.items.map((item, i) => ({ id: `Q${i + 1}`, question: item.question, answer: item.answer }))}
+      <LazyHydrate className="cv-auto">
+        <GetQuote
+          topLabel={getQuote.topLabel}
+          heading={getQuote.heading}
+          description={getQuote.description}
+          contactHeading={getQuote.contactHeading}
+          contactDescription={getQuote.contactDescription}
+          phone="+1 408-664-0987"
+          email="info@examsupportonline.com"
+          liveChatText='Live Chat: Type Yes to Start'
+          formHeading={getQuote.formHeading}
+          formDescription={getQuote.formDescription}
+          btnText="Get Instant Quote"
         />
+      </LazyHydrate>
+      <LazyHydrate className="cv-auto">
+        <ClientReviews
+          badgeTitle={reviews.badgeTitle}
+          mainTitle={reviews.mainTitle}
+          description={reviews.description}
+          buttonText="Contact Us"
+          buttonLink="/contact/"
+          reviews={reviewItems}
+        />
+      </LazyHydrate>
+      {faq && (
+        <LazyHydrate className="cv-auto">
+          <FAQSection
+            mainTitle={faq.mainTitle}
+            description={faq.description}
+            buttonText="Talk to our experts"
+            faqList={faq.items.map((item, i) => ({ id: `Q${i + 1}`, question: item.question, answer: item.answer }))}
+          />
+        </LazyHydrate>
       )}
     </>
   );

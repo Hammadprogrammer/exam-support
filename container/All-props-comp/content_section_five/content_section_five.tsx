@@ -43,7 +43,7 @@ const ContentFive: React.FC<ContentFiveProps> = ({
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
           >
-            <img src={image1} alt="Professional Exam Taker" />
+            <img src={image1} alt="Professional Exam Taker" loading="lazy" decoding="async" />
           </motion.div>
         </div>
 
@@ -66,7 +66,7 @@ const ContentFive: React.FC<ContentFiveProps> = ({
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <img src={image2} alt="Student Studying" />
+            <img src={image2} alt="Student Studying" loading="lazy" decoding="async" />
           </motion.div>
         </div>
 

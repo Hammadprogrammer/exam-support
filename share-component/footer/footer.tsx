@@ -72,7 +72,7 @@ const Footer = () => {
           
           <div className="col-span-2 md:col-span-4 lg:col-span-2">
             <Link href="/" prefetch={false}>
-              <Image src="/logo1.png" alt="Exam Support Online" width={400} height={100} className="w-auto max-w-full h-24 bg-white rounded-lg p-2 mb-5" />
+              <Image src="/logo1.webp" alt="Exam Support Online" width={400} height={100} className="w-auto max-w-full h-24 bg-white rounded-lg p-2 mb-5" />
             </Link>
             <p className="text-[#a0abc0] text-[14px] leading-relaxed">
               Exam Support Online provides expert help for online exams, classes, courses, and assignments. Our qualified tutors deliver reliable, confidential, and affordable support across every subject.
@@ -144,7 +144,7 @@ const Footer = () => {
           <div className="col-span-2 md:col-span-4 lg:col-span-2">
             <h4 className="text-2xl font-bold mb-6 tracking-wide">We Accept</h4>
             <div className="inline-block mt-2">
-               <Image src="/paymenticon.png" alt="Accepted Payments" width={300} height={90} className="w-full max-w-[280px]" />
+               <Image src="/paymenticon.webp" alt="Accepted Payments" width={300} height={90} className="w-full max-w-[280px]" />
             </div>
           </div>
         </div>

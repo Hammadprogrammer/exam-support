@@ -17,7 +17,7 @@ const HeroSection = () => {
               "Dedicated Support Team",
               "Safe and Reliable Process"
             ],
-            bgImage: "/home/1.png"
+            bgImage: "/home/1.webp"
           },
           {
             topText: "Expert GMAT Exam Help",
@@ -29,7 +29,7 @@ const HeroSection = () => {
               "Dedicated Support Team",
               "Safe and Reliable Process"
             ],
-            bgImage: "/home/9.jpg"
+            bgImage: "/home/9.webp"
           },
           {
             topText: "Guaranteed Top Scores",
@@ -41,7 +41,7 @@ const HeroSection = () => {
               "Dedicated Support Team",
               "Safe and Reliable Process"
             ],
-            bgImage: "/home/hero.jpg"
+            bgImage: "/home/hero.webp"
           }
         ]}
       />

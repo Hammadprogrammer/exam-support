@@ -5,28 +5,28 @@ import ClientReviews from '@/container/All-props-comp/client_reviews/client_revi
 const ClientReviewsHome = () => {
   const reviewsData = [
     {
-      image: "/t2.jpg", 
+      image: "/t2.webp", 
       name: "James Wilson",
       location: "USA",
       stars: 5,
       reviewText: "I was very nervous about the Data Insights section of the new GMAT Focus Edition. Then I decided to get expert help from Exam Support Online. The expert tutor provided excellent guidance, and I highly recommend them to others as well!"
     },
     {
-      image: "/t4.jpg", 
+      image: "/t4.webp", 
       name: "Sarah Mitchell",
       location: "USA",
       stars: 5,
       reviewText: "It was difficult for me to balance my full-time job, and preparation seemed impossible. I got help from Exam Support Online, and they made the entire preparation process smooth."
     },
     {
-      image: "/t1.jpg",
+      image: "/t1.webp",
       name: "Daniel Smith",
       location: "USA",
       stars: 5,
       reviewText: "I had doubts about how someone could help me clear my exam. But now, I think getting expert GMAT preparation support was the best decision."
     },
     {
-      image: "/t3.jpg",
+      image: "/t3.webp",
       name: "Emily Carter",
       location: "USA",
       stars: 5,

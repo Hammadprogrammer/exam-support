@@ -5,28 +5,28 @@ import ClientReviews from '@/container/All-props-comp/client_reviews/client_revi
 const ClientReviewsHome = () => {
   const reviewsData = [
     {
-      image: "/t2.jpg", 
+      image: "/t2.webp", 
       name: "Sarah Ahmed",
       location: "New York",
       stars: 5,
       reviewText: "I need assignment help, and my friend suggested this site to me. They handled my business assignment perfectly and delivered it two days early. I highly recommend this service!"
     },
     {
-      image: "/t4.jpg", 
+      image: "/t4.webp", 
       name: "James Wilson",
       location: "Texas",
       stars: 5,
       reviewText: "I used this site multiple times, and they gave me on-time support, and I got an A every time."
     },
     {
-      image: "/t1.jpg",
+      image: "/t1.webp",
       name: "Emily Carter",
       location: "Florida",
       stars: 5,
       reviewText: "I appreciate your help with my assignment work and would suggest it to others who are facing difficulty with their assignment work."
     },
     {
-      image: "/t3.jpg",
+      image: "/t3.webp",
       name: "Daniel Smith",
       location: "California",
       stars: 5,

@@ -17,7 +17,7 @@ const HeroSection = () => {
               "Affordable Price",
               "24/7 Availability"
             ],
-            bgImage: "/home/hero.jpg"
+            bgImage: "/home/hero.webp"
           }
         ]}
       />

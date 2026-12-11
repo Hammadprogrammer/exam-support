@@ -53,7 +53,7 @@ const AboutTeam: React.FC<AboutTeamProps> = ({
   heading = "Reliable Trusted Experts to Take Exam for Me",
   statValue = 85,
   statLabel = "Satisfied Students and parents",
-  imageSrc = "/subject/1.jpg",
+  imageSrc = "/subject/1.webp",
   features = [
     {
       icon: <AutoStoriesIcon />,

@@ -1,19 +1,11 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/share-component/navbar/navbar";
 import Footer from "@/share-component/footer/footer";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import WhatsAppButton from "@/share-component/whatsapp/whatsapp";
+import LazyHydrate from "@/share-component/lazy-hydrate/lazy-hydrate";
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v16-appRouter";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.examsupportonline.com'),
@@ -41,26 +33,45 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en-US">
       <head>
       </head>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        <Navbar />
-        {children}
-        <Footer />
-        <Script id="tawk-to" strategy="afterInteractive">
+      <body className="antialiased">
+        <noscript>
+          <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W9SX9Z3L" height="0" width="0" style={{ display: "none", visibility: "hidden" }} />
+        </noscript>
+        <AppRouterCacheProvider>
+          <Navbar />
+          {children}
+          <LazyHydrate className="cv-auto">
+            <Footer />
+          </LazyHydrate>
+        </AppRouterCacheProvider>
+        <WhatsAppButton />
+        <Script id="third-party" strategy="afterInteractive">
           {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
             var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
             (function () {
-              var s1 = document.createElement("script");
-              var s0 = document.getElementsByTagName("script")[0];
-              s1.async = true;
-              s1.src = "https://embed.tawk.to/6b0cd85049850b3cb77c4f6d/1k8l2puvt";
-              s1.charset = "UTF-8";
-              s1.setAttribute("crossorigin", "*");
-              s0.parentNode.insertBefore(s1, s0);
+              var loaded = false, events = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'mousemove'];
+              function inject(src, attrs) {
+                var s = document.createElement('script');
+                s.async = true;
+                s.src = src;
+                for (var k in attrs) s.setAttribute(k, attrs[k]);
+                document.head.appendChild(s);
+              }
+              function load() {
+                if (loaded) return;
+                loaded = true;
+                events.forEach(function (e) { window.removeEventListener(e, load); });
+                inject('https://www.googletagmanager.com/gtm.js?id=GTM-W9SX9Z3L', {});
+                inject('https://embed.tawk.to/6b0cd85049850b3cb77c4f6d/1k8l2puvt', { charset: 'UTF-8', crossorigin: '*' });
+              }
+              events.forEach(function (e) { window.addEventListener(e, load, { passive: true }); });
             })();
           `}
         </Script>

@@ -5,28 +5,28 @@ import ClientReviews from '@/container/All-props-comp/client_reviews/client_revi
 const ClientReviewsHome = () => {
   const reviewsData = [
     {
-      image: "/t2.jpg", 
+      image: "/t2.webp", 
       name: "James Wilson",
       location: "USA",
       stars: 5,
       reviewText: "Honestly, I didn't have time to complete the course, but these guys took care of everything professionally and helped me get an A discreetly and efficiently."
     },
     {
-      image: "/t4.jpg", 
+      image: "/t4.webp", 
       name: "Sarah Mitchell",
       location: "USA",
       stars: 5,
       reviewText: "I work full-time and was unable to take the exam on my own. Their team handled everything seamlessly, and I passed without stress."
     },
     {
-      image: "/t1.jpg",
+      image: "/t1.webp",
       name: "Daniel Smith",
       location: "USA",
       stars: 5,
       reviewText: "I needed someone to take my CompTIA exam and was terrified of failing again after my first attempt. But I found this service. Real experts, no AI, and everything was handled on time."
     },
     {
-      image: "/t3.jpg",
+      image: "/t3.webp",
       name: "Emily Carter",
       location: "USA",
       stars: 5,

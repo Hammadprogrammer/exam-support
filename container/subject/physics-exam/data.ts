@@ -11,7 +11,7 @@ const data: SubjectPageData = {
       'Providing 24-hour support for all your queries and concept clarification.',
       'Helping you work towards achieving A or B grades.',
     ],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',
@@ -91,7 +91,7 @@ const data: SubjectPageData = {
     contactHeading: 'Place your request here',
     contactDescription: 'We will connect you with a physics tutor you can trust.',
     formHeading: 'Get 50% Off on Sign-Up',
-    formDescription: 'Get 20% off on your first session.',
+    formDescription: 'Get 50% off on your first session.',
   },
   reviews: {
     badgeTitle: 'Honest Review',

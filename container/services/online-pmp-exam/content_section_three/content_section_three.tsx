@@ -33,8 +33,8 @@ const ContentSectionThree = () => {
             text: "With us, your money is safe, as we offer a full refund. We always try to satisfy our students, but in case we don't, we promise to give your money back within the warranty period."
           }
         ]}
-        image1="/service/7.jpg"
-        image2="/service/6.jpg"
+        image1="/service/7.webp"
+        image2="/service/6.webp"
       />
     </>
   );

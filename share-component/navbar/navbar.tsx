@@ -12,9 +12,77 @@ import {
   Shield as ShieldIcon, Description, ContactMail
 } from '@mui/icons-material';
 import styles from './navbar.module.scss';
+import LazyHydrate from '@/share-component/lazy-hydrate/lazy-hydrate';
+
+type NavItem = { name: string; url: string; icon: React.ReactNode };
+
+const isPathActive = (pathname: string, path: string) => {
+  if (!path) return false;
+  const normalizedPath = path.replace(/\/+$/, "") || "/";
+  const normalizedPathname = pathname.replace(/\/+$/, "") || "/";
+  return normalizedPathname === normalizedPath;
+};
+
+const MegaMenuLinks = React.memo(function MegaMenuLinks({ items, pathname }: { items: NavItem[]; pathname: string }) {
+  return (
+    <LazyHydrate className="flex flex-col">
+      {items.map((item) => (
+        <Link key={item.name} href={item.url} prefetch={false} className={`${styles.flexItem} ${isPathActive(pathname, item.url) ? styles.dropdownActive : ''}`}>
+          {item.icon} {item.name}
+        </Link>
+      ))}
+    </LazyHydrate>
+  );
+});
+
+// Footer Services with added Icons to match the "old design" look
+const services: NavItem[] = [
+  { name: "Assignment Help", url: "/assignment-help/", icon: <HistoryEdu /> },
+  { name: "Essay Help", url: "/essay-help/", icon: <Description /> },
+  { name: "Homework Help", url: "/homework-help/", icon: <MenuBook /> },
+  { name: "Take My AWS Exam", url: "/take-my-aws-exam/", icon: <Computer /> },
+  { name: "Take My Microsoft Azure Exam", url: "/take-my-microsoft-azure-exam/", icon: <Computer /> },
+  { name: "Take My CompTIA Exam", url: "/take-my-comptia-exam/", icon: <Computer /> },
+  { name: "Take My GED Exam", url: "/take-my-ged-exam/", icon: <Quiz /> },
+  { name: "Take My GMAT Exam", url: "/take-my-gmat-exam/", icon: <Computer /> },
+  { name: "Take My GRE Exam", url: "/take-my-gre-exam/", icon: <MenuBook /> },
+  { name: "Take My HESI Exam", url: "/take-my-hesi-exam/", icon: <LocalHospital /> },
+  { name: "Take My HiSET Exam", url: "/take-my-hiset-exam/", icon: <Quiz /> },
+  { name: "Take My Insurance Exam", url: "/take-my-insurance-exam/", icon: <ShieldIcon /> },
+  { name: "Take My Lean Six Sigma Exam", url: "/take-my-lean-six-sigma-exam/", icon: <BusinessCenter /> },
+  { name: "Take My LSAT Exam", url: "/take-my-lsat-exam/", icon: <Gavel /> },
+  { name: "Take My PMP Exam", url: "/take-my-pmp-exam/", icon: <BusinessCenter /> },
+  { name: "Take My Real Estate Exam", url: "/take-my-real-estate-exam/", icon: <HomeIcon /> },
+  { name: "Take My TEAS Exam", url: "/take-my-teas-exam/", icon: <Biotech /> },
+];
+
+// Footer Subjects with added Icons to match the "old design" look
+const subjects: NavItem[] = [
+  { name: "Take My Accounting Exam For Me", url: "/take-my-accounting-exam-for-me/", icon: <BarChart /> },
+  { name: "Take My Algebra Exam For Me", url: "/take-my-algebra-exam-for-me/", icon: <Functions /> },
+  { name: "Take My Biology Exam For Me", url: "/take-my-biology-exam-for-me/", icon: <Biotech /> },
+  { name: "Take My Business Law Exam For Me", url: "/take-my-business-law-exam-for-me/", icon: <BusinessCenter /> },
+  { name: "Take My Calculus Exam For Me", url: "/take-my-calculus-exam-for-me/", icon: <Functions /> },
+  { name: "Take My Chemistry Exam For Me", url: "/take-my-chemistry-exam-for-me/", icon: <Science /> },
+  { name: "Take My Computer Science Exam For Me", url: "/take-my-computer-science-exam-for-me/", icon: <Computer /> },
+  { name: "Take My Economics Exam For Me", url: "/take-my-economics-exam-for-me/", icon: <BarChart /> },
+  { name: "Take My English Exam For Me", url: "/take-my-english-exam-for-me/", icon: <MenuBook /> },
+  { name: "Take My Finance Exam For Me", url: "/take-my-finance-exam-for-me/", icon: <Functions /> },
+  { name: "Take My History Exam For Me", url: "/take-my-history-exam-for-me/", icon: <HistoryEdu /> },
+  { name: "Take My Law Exam For Me", url: "/take-my-law-exam-for-me/", icon: <Gavel /> },
+  { name: "Take My Math Exam For Me", url: "/take-my-math-exam-for-me/", icon: <Functions /> },
+  { name: "Take My Nursing Exam For Me", url: "/take-my-nursing-exam-for-me/", icon: <LocalHospital /> },
+  { name: "Take My Philosophy Exam For Me", url: "/take-my-philosophy-exam-for-me/", icon: <PsychologyAlt /> },
+  { name: "Take My Physics Exam For Me", url: "/take-my-physics-exam-for-me/", icon: <Science /> },
+  { name: "Take My Psychology Exam For Me", url: "/take-my-psychology-exam-for-me/", icon: <Psychology /> },
+  { name: "Take My Sociology Exam For Me", url: "/take-my-sociology-exam-for-me/", icon: <People /> },
+  { name: "Take My Statistics Exam For Me", url: "/take-my-statistics-exam-for-me/", icon: <BarChart /> },
+  { name: "Take My WGU Exam", url: "/take-my-wgu-exam/", icon: <School /> }
+];
 
 const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [drawerReady, setDrawerReady] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const pathname = usePathname();
   const wrapperRef = useRef<HTMLDivElement>(null);
@@ -22,7 +90,10 @@ const Navbar = () => {
   useEffect(() => {
     const handleOpen = (e: Event) => {
       const name = (e as CustomEvent<string>).detail;
-      if (window.innerWidth < 1024) setMobileOpen(true);
+      if (window.innerWidth < 1024) {
+        setMobileOpen(true);
+        setDrawerReady(true);
+      }
       setOpenDropdown(name);
     };
     const handleOutside = (e: MouseEvent) => {
@@ -38,64 +109,15 @@ const Navbar = () => {
     };
   }, []);
 
-  // Footer Services with added Icons to match the "old design" look
-  const services = [
-    { name: "Assignment Help", url: "/assignment-help/", icon: <HistoryEdu /> },
-    { name: "Essay Help", url: "/essay-help/", icon: <Description /> },
-    { name: "Homework Help", url: "/homework-help/", icon: <MenuBook /> },
-    { name: "Take My AWS Exam", url: "/take-my-aws-exam/", icon: <Computer /> },
-    { name: "Take My Microsoft Azure Exam", url: "/take-my-microsoft-azure-exam/", icon: <Computer /> },
-    { name: "Take My CompTIA Exam", url: "/take-my-comptia-exam/", icon: <Computer /> },
-    { name: "Take My GED Exam", url: "/take-my-ged-exam/", icon: <Quiz /> },
-    { name: "Take My GMAT Exam", url: "/take-my-gmat-exam/", icon: <Computer /> },
-    { name: "Take My GRE Exam", url: "/take-my-gre-exam/", icon: <MenuBook /> },
-    { name: "Take My HESI Exam", url: "/take-my-hesi-exam/", icon: <LocalHospital /> },
-    { name: "Take My HiSET Exam", url: "/take-my-hiset-exam/", icon: <Quiz /> },
-    { name: "Take My Insurance Exam", url: "/take-my-insurance-exam/", icon: <ShieldIcon /> },
-    { name: "Take My Lean Six Sigma Exam", url: "/take-my-lean-six-sigma-exam/", icon: <BusinessCenter /> },
-    { name: "Take My LSAT Exam", url: "/take-my-lsat-exam/", icon: <Gavel /> },
-    { name: "Take My PMP Exam", url: "/take-my-pmp-exam/", icon: <BusinessCenter /> },
-    { name: "Take My Real Estate Exam", url: "/take-my-real-estate-exam/", icon: <HomeIcon /> },
-    { name: "Take My TEAS Exam", url: "/take-my-teas-exam/", icon: <Biotech /> },
-  ];
-
-  // Footer Subjects with added Icons to match the "old design" look
-  const subjects = [
-    { name: "Take My Accounting Exam For Me", url: "/take-my-accounting-exam-for-me/", icon: <BarChart /> },
-    { name: "Take My Algebra Exam For Me", url: "/take-my-algebra-exam-for-me/", icon: <Functions /> },
-    { name: "Take My Biology Exam For Me", url: "/take-my-biology-exam-for-me/", icon: <Biotech /> },
-    { name: "Take My Business Law Exam For Me", url: "/take-my-business-law-exam-for-me/", icon: <BusinessCenter /> },
-    { name: "Take My Calculus Exam For Me", url: "/take-my-calculus-exam-for-me/", icon: <Functions /> },
-    { name: "Take My Chemistry Exam For Me", url: "/take-my-chemistry-exam-for-me/", icon: <Science /> },
-    { name: "Take My Computer Science Exam For Me", url: "/take-my-computer-science-exam-for-me/", icon: <Computer /> },
-    { name: "Take My Economics Exam For Me", url: "/take-my-economics-exam-for-me/", icon: <BarChart /> },
-    { name: "Take My English Exam For Me", url: "/take-my-english-exam-for-me/", icon: <MenuBook /> },
-    { name: "Take My Finance Exam For Me", url: "/take-my-finance-exam-for-me/", icon: <Functions /> },
-    { name: "Take My History Exam For Me", url: "/take-my-history-exam-for-me/", icon: <HistoryEdu /> },
-    { name: "Take My Law Exam For Me", url: "/take-my-law-exam-for-me/", icon: <Gavel /> },
-    { name: "Take My Math Exam For Me", url: "/take-my-math-exam-for-me/", icon: <Functions /> },
-    { name: "Take My Nursing Exam For Me", url: "/take-my-nursing-exam-for-me/", icon: <LocalHospital /> },
-    { name: "Take My Philosophy Exam For Me", url: "/take-my-philosophy-exam-for-me/", icon: <PsychologyAlt /> },
-    { name: "Take My Physics Exam For Me", url: "/take-my-physics-exam-for-me/", icon: <Science /> },
-    { name: "Take My Psychology Exam For Me", url: "/take-my-psychology-exam-for-me/", icon: <Psychology /> },
-    { name: "Take My Sociology Exam For Me", url: "/take-my-sociology-exam-for-me/", icon: <People /> },
-    { name: "Take My Statistics Exam For Me", url: "/take-my-statistics-exam-for-me/", icon: <BarChart /> },
-    { name: "Take My WGU Exam", url: "/take-my-wgu-exam/", icon: <School /> }
-  ];
-
   const handleDrawerToggle = () => {
     setMobileOpen(!mobileOpen);
+    setDrawerReady(true);
     setOpenDropdown(null); 
   };
 
   const handleDropdown = (name: string) => setOpenDropdown(openDropdown === name ? null : name);
 
-  const isActive = (path: string) => {
-    if (!path) return false;
-    const normalizedPath = path.replace(/\/+$/, "") || "/";
-    const normalizedPathname = pathname.replace(/\/+$/, "") || "/";
-    return normalizedPathname === normalizedPath;
-  };
+  const isActive = (path: string) => isPathActive(pathname, path);
 
   const isCategoryActive = (basePath: string) => {
     if (!basePath) return false;
@@ -112,7 +134,7 @@ const Navbar = () => {
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center">
               <Link href="/" prefetch={false}>
-                <Image src="/logo1.png" alt="Logo" width={340} height={85} priority className={styles.logo} />
+                <Image src="/logo1.webp" alt="Logo" width={340} height={85} priority className={styles.logo} />
               </Link>
             </div>
 
@@ -128,13 +150,7 @@ const Navbar = () => {
                   Services <KeyboardArrowDown className={styles.arrowIcon} />
                 </span>
                 <div className={`${styles.megaMenu} ${styles.scrollMenu} ${openDropdown === 'ser' ? styles.show : ''}`}>
-                  {services.map((item) => {
-                    return (
-                      <Link key={item.name} href={item.url} prefetch={false} className={`${styles.flexItem} ${isActive(item.url) ? styles.dropdownActive : ''}`}>
-                        {item.icon} {item.name}
-                      </Link>
-                    );
-                  })}
+                  <MegaMenuLinks items={services} pathname={pathname} />
                 </div>
               </div>
 
@@ -144,13 +160,7 @@ const Navbar = () => {
                   Subjects <KeyboardArrowDown className={styles.arrowIcon} />
                 </span>
                 <div className={`${styles.megaMenu} ${styles.scrollMenu} ${openDropdown === 'sub' ? styles.show : ''}`}>
-                  {subjects.map((sub) => {
-                     return (
-                      <Link key={sub.name} href={sub.url} prefetch={false} className={`${styles.flexItem} ${isActive(sub.url) ? styles.dropdownActive : ''}`}>
-                        {sub.icon} {sub.name}
-                      </Link>
-                    );
-                  })}
+                  <MegaMenuLinks items={subjects} pathname={pathname} />
                 </div>
               </div>
 
@@ -186,8 +196,9 @@ const Navbar = () => {
       {/* Mobile Drawer */}
       <div className={`fixed inset-0 bg-black/50 z-[1000] transition-opacity duration-300 lg:hidden ${mobileOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'}`} onClick={handleDrawerToggle}>
         <div className={`fixed inset-y-0 right-0 w-[300px] bg-white shadow-xl transform transition-transform duration-300 ease-in-out ${mobileOpen ? 'translate-x-0' : 'translate-x-full'}`} onClick={e => e.stopPropagation()}>
+          {drawerReady && (<>
           <div className="flex justify-between items-center p-5 border-b border-[#e6ebf5]">
-            <Image src="/logo1.png" alt="Logo" width={200} height={50} className={styles.drawerLogo} />
+            <Image src="/logo1.webp" alt="Logo" width={200} height={50} className={styles.drawerLogo} />
             <button onClick={handleDrawerToggle} className="text-[#4a5578]">
               <CloseIcon />
             </button>
@@ -249,6 +260,7 @@ const Navbar = () => {
               </Link>
             </div>
           </div>
+          </>)}
         </div>
       </div>
     </div>

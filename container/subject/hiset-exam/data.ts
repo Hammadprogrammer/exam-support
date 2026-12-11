@@ -12,7 +12,7 @@ const data: SubjectPageData = {
       'Certified HiSET Professionals',
       'Full Confidentiality Assured',
     ],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

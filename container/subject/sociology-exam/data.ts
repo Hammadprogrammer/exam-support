@@ -13,7 +13,7 @@ const data: SubjectPageData = {
       'Support to Help You Aim for A or B Grades',
       'Stress-Free Exam Preparation',
     ],
-    bgImage: '/home/hero.jpg',
+    bgImage: '/home/hero.webp',
   },
   services: {
     badge: 'Our Services',

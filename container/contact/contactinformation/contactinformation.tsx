@@ -95,7 +95,7 @@ Contact our support team anytime — We’re here 24/7 to guide you toward stres
           >
             <div className={styles.imageContainer}>
               <Image 
-                src="/contact1.png" 
+                src="/contact1.webp" 
                 alt="Contact Information" 
                 width={500} 
                 height={500}
