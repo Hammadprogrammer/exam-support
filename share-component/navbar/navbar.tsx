@@ -134,7 +134,7 @@ const Navbar = () => {
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center">
               <Link href="/" prefetch={false}>
-                <Image src="/logo1.webp" alt="Logo" width={340} height={85} priority className={styles.logo} />
+                <Image src="/websitelogo.png" alt="Exam Support Online" width={559} height={447} priority className={styles.logo} />
               </Link>
             </div>
 
@@ -198,7 +198,7 @@ const Navbar = () => {
         <div className={`fixed inset-y-0 right-0 w-[300px] bg-white shadow-xl transform transition-transform duration-300 ease-in-out ${mobileOpen ? 'translate-x-0' : 'translate-x-full'}`} onClick={e => e.stopPropagation()}>
           {drawerReady && (<>
           <div className="flex justify-between items-center p-5 border-b border-[#e6ebf5]">
-            <Image src="/logo1.webp" alt="Logo" width={200} height={50} className={styles.drawerLogo} />
+            <Image src="/websitelogo.png" alt="Exam Support Online" width={559} height={447} className={styles.drawerLogo} />
             <button onClick={handleDrawerToggle} className="text-[#4a5578]">
               <CloseIcon />
             </button>

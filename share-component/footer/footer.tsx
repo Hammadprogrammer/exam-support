@@ -72,7 +72,7 @@ const Footer = () => {
           
           <div className="col-span-2 md:col-span-4 lg:col-span-2">
             <Link href="/" prefetch={false}>
-              <Image src="/logo1.webp" alt="Exam Support Online" width={400} height={100} className="w-auto max-w-full h-24 bg-white rounded-lg p-2 mb-5" />
+              <Image src="/websitelogo.png" alt="Exam Support Online" width={559} height={447} className="w-auto max-w-full h-24 bg-white rounded-lg p-2 mb-5" />
             </Link>
             <p className="text-[#a0abc0] text-[14px] leading-relaxed">
               Exam Support Online provides expert help for online exams, classes, courses, and assignments. Our qualified tutors deliver reliable, confidential, and affordable support across every subject.
