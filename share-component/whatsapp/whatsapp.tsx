@@ -1,4 +1,4 @@
-const WHATSAPP_URL = "https://wa.me/12292028857?text=" + encodeURIComponent("Hi, I need help with my exam.");
+const WHATSAPP_URL = "https://wa.me/12029886585?text=" + encodeURIComponent("Hi, I need help with my exam.");
 
 export default function WhatsAppButton() {
   return (

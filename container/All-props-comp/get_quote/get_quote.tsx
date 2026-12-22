@@ -46,7 +46,7 @@ const GetQuote: React.FC<GetQuoteProps> = ({
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const message = `Name: ${formData.name}%0AEmail: ${formData.email}%0APhone: ${formData.phone}`;
-    window.open(`https://wa.me/12292028857?text=${message}`, '_blank');
+    window.open(`https://wa.me/12029886585?text=${message}`, '_blank');
   };
 
   // SEO: Structured Data

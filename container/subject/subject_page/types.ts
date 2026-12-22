@@ -75,6 +75,7 @@ export interface SubjectPageData {
     description: string;
     contactHeading: string;
     contactDescription: string;
+    phone?: string;
     formHeading: string;
     formDescription: string;
   };

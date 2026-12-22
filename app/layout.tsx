@@ -27,6 +27,26 @@ export const metadata: Metadata = {
   }
 };
 
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Exam Support Online",
+  "alternateName": "Exam Support Online",
+  "url": "https://www.examsupportonline.com/",
+  "logo": "https://www.examsupportonline.com/websitelogo.png",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+12029886585",
+    "contactType": "customer service",
+    "areaServed": "US",
+    "availableLanguage": "en",
+  },
+  "sameAs": [
+    "https://www.facebook.com/ExamSupportOnline",
+    "https://www.instagram.com/exam_support_online",
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -35,6 +55,10 @@ export default function RootLayout({
   return (
     <html lang="en-US">
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
       </head>
       <body className="antialiased">
         <noscript>

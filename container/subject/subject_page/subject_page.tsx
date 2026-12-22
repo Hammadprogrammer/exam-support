@@ -236,7 +236,7 @@ const SubjectPage = ({ data }: { data: SubjectPageData }) => {
           description={getQuote.description}
           contactHeading={getQuote.contactHeading}
           contactDescription={getQuote.contactDescription}
-          phone="+1 408-664-0987"
+          phone={getQuote.phone || "+1 408-664-0987"}
           email="info@examsupportonline.com"
           liveChatText='Live Chat: Type Yes to Start'
           formHeading={getQuote.formHeading}
